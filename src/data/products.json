@@ -110,7 +110,7 @@
       "name": "Amazon Prime",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/prime-video-caramel-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -156,7 +156,7 @@
       "name": "YouTube Premium",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/e3e3f8fb-c852-446b-8a10-987b9da830ef.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -202,7 +202,7 @@
       "name": "Vidio",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/vidio-brown-script-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -363,7 +363,7 @@
       "name": "Disney+",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/disney-cocoa-cream-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -474,7 +474,7 @@
       "name": "HBO",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/minimalist-hbo-logo-on-cream-background.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -555,7 +555,7 @@
       "name": "Viu",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/minimalist-viu-play-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -646,7 +646,7 @@
       "name": "Youku",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/youku-double-chevron-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -702,7 +702,7 @@
       "name": "Loklok",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/loklok-play-tv-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -798,7 +798,7 @@
       "name": "WeTV",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/layered-cocoa-play-logo-with-wetv.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -849,7 +849,7 @@
       "name": "iQIYI",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/iqiyi-mocha-play-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -945,7 +945,7 @@
       "name": "Crunchyroll",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/crunchyroll-logo-on-cream-background.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -986,7 +986,7 @@
       "name": "Bstation",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/bstation-retro-tv-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -1032,7 +1032,7 @@
       "name": "RCTI+",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/rounded-rcti-ribbon-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -1078,7 +1078,7 @@
       "name": "Vision+",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/vision-playmark-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
@@ -1126,46 +1126,10 @@
       "terms": []
     },
     {
-      "name": "Gagaoolala",
-      "category": "Entertainment",
-      "status": "available",
-      "image": "/images/placeholder.svg",
-      "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
-      "options": [
-        {
-          "duration": "1 hari",
-          "price": 5000,
-          "group": "Sharing"
-        },
-        {
-          "duration": "3 hari",
-          "price": 7000,
-          "group": "Sharing"
-        },
-        {
-          "duration": "7 hari",
-          "price": 12000,
-          "group": "Sharing"
-        },
-        {
-          "duration": "1 bulan",
-          "price": 20000,
-          "group": "Sharing"
-        },
-        {
-          "duration": "3 bulan",
-          "price": 30000,
-          "group": "Sharing"
-        }
-      ],
-      "specifications": [],
-      "terms": []
-    },
-    {
       "name": "Mango TV",
       "category": "Entertainment",
       "status": "available",
-      "image": "/images/placeholder.svg",
+      "image": "/images/mangotv-leaf-and-play-logo.png",
       "description": "Pilih tipe akun dan durasi yang kamu mau. Tanyakan ketersediaan stok lewat WhatsApp.",
       "options": [
         {
